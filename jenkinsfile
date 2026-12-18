@@ -4,19 +4,19 @@ pipeline {
     stages {
         stage('Check Python') {
             steps {
-                bat 'C://Users//shakthi//AppData//Local//Programs//Python//Python314/python.exe'
+                PYTHON = 'C:\\Users\\shakthi\\AppData\\Local\\Programs\\Python\\Python314\\python.exe'
             }
         }
 
         stage('Install Dependencies') {
             steps {
-                bat 'C://Users//shakthi//AppData//Local//Programs//Python//Python314/python.exe'
+                PYTHON = 'C:\\Users\\shakthi\\AppData\\Local\\Programs\\Python\\Python314\\python.exe'
             }
         }
 
         stage('Build') {
             steps {
-                bat 'C://Python314//python.exe app.py'
+                bat"%PYTHON%" app.py'
             }
         }
     }
