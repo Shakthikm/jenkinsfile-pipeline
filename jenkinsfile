@@ -1,22 +1,20 @@
 pipeline {
     agent any
 
+    environment {
+        PYTHON = 'C:\\Users\\shakthi\\AppData\\Local\\Programs\\Python\\Python314\\python.exe'
+    }
+
     stages {
         stage('Check Python') {
             steps {
-                PYTHON = 'C:\\Users\\shakthi\\AppData\\Local\\Programs\\Python\\Python314\\python.exe'
-            }
-        }
-
-        stage('Install Dependencies') {
-            steps {
-                PYTHON = 'C:\\Users\\shakthi\\AppData\\Local\\Programs\\Python\\Python314\\python.exe'
+                bat '"%PYTHON%" --version'
             }
         }
 
         stage('Build') {
             steps {
-                bat"%PYTHON%" app.py'
+                bat '"%PYTHON%" app.py'
             }
         }
     }
