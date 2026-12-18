@@ -16,7 +16,7 @@ pipeline {
 
         stage('Build') {
             steps {
-                bat 'C:\\Python314\\python.exe app.py'
+                bat 'C://Python314//python.exe app.py'
             }
         }
     }
